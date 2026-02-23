@@ -1,23 +1,80 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Shop</title>
+    <title>Modern Shop | Premium Shopping</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <h1>🛒 Simple Shopping Website</h1>
-        <div class="cart">
-            Cart: <span id="cart-count">0</span>
+    <!-- ================= HEADER ================= -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <h1>🛍 ModernShop</h1>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="cart">
+                🛒 <span>Cart</span>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
         </div>
     </header>
 
-    <section class="products" id="product-list">
-        <!-- Products will load from JavaScript -->
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>Discover the Latest Trends</h2>
+            <p>Shop premium products with modern design and unbeatable prices.</p>
+            <button class="btn-primary">Shop Now</button>
+        </div>
     </section>
 
+
+    <!-- ================= PRODUCTS ================= -->
+    <main>
+        <section class="products container" id="product-list">
+            <!-- Products will be dynamically inserted here -->
+        </section>
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <h3>ModernShop</h3>
+                <p>Premium quality products with modern design.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Modern Shop | Designed by Atharva</p>
+        </div>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
